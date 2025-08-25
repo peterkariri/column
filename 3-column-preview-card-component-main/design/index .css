@@ -1,0 +1,40 @@
+.parent {
+  display: flex;
+  overflow: hidden;
+  width: 70%;
+  margin: 40px auto;
+  border-radius: 3px;
+}
+.sedans {
+  background-color: hsl(31, 77%, 52%);
+  padding: 15px;
+}
+.suv {
+  background-color: hsl(184, 100%, 22%);
+  padding: 15px;
+}
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+  height: 300px;
+  padding: 15px;
+}
+button {
+  border-radius: 9px;
+  border: none;
+}
+button a {
+  text-decoration: none;
+}
+.sedans .seda {
+  color: hsl(31, 77%, 52%);
+}
+@media (max-width: 600px) {
+  .parent {
+    display: flex;
+    flex-direction: column;
+overflow: hidden;
+    width: 70%;
+    margin: 40px auto;
+    border-radius: 9px;
+  }
+}
