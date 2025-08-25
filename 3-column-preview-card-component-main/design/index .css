@@ -32,7 +32,7 @@ button a {
   .parent {
     display: flex;
     flex-direction: column;
-overflow: hidden;
+    overflow: hidden;
     width: 70%;
     margin: 40px auto;
     border-radius: 9px;
